@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="FurnishingsTracker:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/FurnishingsTracker_jar</output-path>
+    <root id="archive" name="FurnishingsTracker.jar">
+      <element id="module-output" name="FurnishingsTracker" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../sqlite-jdbc-3.47.0.0.jar" path-in-jar="/" />
+      <element id="module-source" name="FurnishingsTracker" />
+    </root>
+  </artifact>
+</component>
